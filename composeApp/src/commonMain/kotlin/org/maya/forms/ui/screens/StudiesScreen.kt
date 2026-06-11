@@ -22,7 +22,6 @@ import org.maya.forms.ui.components.StudyCard
 fun StudiesScreen(onStudySelected: (Study) -> Unit) {
     var studies by remember { mutableStateOf<List<Study>>(emptyList()) }
     var isLoading by remember { mutableStateOf(true) }
-    val scope = rememberCoroutineScope()
 
     LaunchedEffect(Unit) {
         try {
